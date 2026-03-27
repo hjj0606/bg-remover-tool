@@ -99,7 +99,7 @@ function processFile(file) {
         elements.processedImage.style.display = 'none';
 
         // 显示处理区域
-        elements.uploadSection.style.display = 'none';
+        elements.uploadContainer.style.display = 'none';
         elements.processSection.style.display = 'block';
         elements.downloadSection.style.display = 'none';
     };
@@ -203,7 +203,7 @@ function hideLoadingState() {
 // 重新上传
 function reset() {
     elements.processSection.style.display = 'none';
-    elements.uploadSection.style.display = 'block';
+    elements.uploadContainer.style.display = 'block';
     elements.downloadSection.style.display = 'none';
     elements.errorSection.style.display = 'none';
     elements.fileInput.value = '';
